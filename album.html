@@ -1,0 +1,119 @@
+<!doctype html><html lang='es'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><meta name='robots' content='noindex,nofollow,noarchive'></head><body><style>.home{position:fixed;top:14px;left:14px;z-index:50;width:44px;height:44px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:20px;backdrop-filter:blur(4px);box-shadow:0 4px 14px rgba(0,0,0,.3)}</style><a class='home' href='index.html'>⌂</a><title>Comiendo Juntos — Álbum para Papá</title><style>
+:root{--ink:#2b2622;--soft:#6f655c;--paper:#f5f1ea;--card:#fffdf9;--line:#e6ddd0;--accent:#b8763e;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+img{display:block;max-width:100%}
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8vh 6vw;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:blur(22px) brightness(.55) saturate(1.1);transform:scale(1.15)}
+.hero .scrim{position:absolute;inset:0;background:radial-gradient(circle at 50% 40%,rgba(0,0,0,.15),rgba(0,0,0,.65))}
+.hero>*{position:relative;z-index:2;color:#fff}
+.kicker{letter-spacing:.42em;text-transform:uppercase;font-size:13px;opacity:.9;margin-bottom:18px}
+.hero h1{font-size:clamp(42px,9vw,92px);font-weight:800;letter-spacing:-.02em;line-height:.98;text-shadow:0 2px 30px rgba(0,0,0,.4)}
+.hero .sub{margin-top:18px;font-size:clamp(16px,2.6vw,21px);opacity:.95}
+.hero .meta{margin-top:30px;font-size:14px;letter-spacing:.18em;text-transform:uppercase;opacity:.85;border:1px solid rgba(255,255,255,.35);padding:9px 18px;border-radius:999px}
+.coverframe{margin-top:42px;width:min(340px,72vw);border-radius:14px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45);border:5px solid #fff;transform:rotate(-1.5deg)}
+.scroll{margin-top:46px;font-size:13px;opacity:.8;animation:b 2s infinite}
+@keyframes b{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+.intro{max-width:760px;margin:0 auto;padding:13vh 7vw 9vh;text-align:center}
+.intro .lead{font-size:clamp(22px,3.6vw,30px);font-weight:300;color:var(--ink)}
+.intro p{margin-top:22px;font-size:18px;color:var(--soft)}
+.intro .sign{margin-top:30px;font-style:italic;color:var(--accent);font-size:18px}
+.year{max-width:1180px;margin:0 auto;padding:38px 5vw 10px}
+.year h2{font-size:clamp(30px,6vw,54px);font-weight:800;color:var(--accent);opacity:.9;letter-spacing:-.01em;border-bottom:2px solid var(--line);padding-bottom:8px}
+.grid{max-width:1180px;margin:0 auto;padding:18px 5vw 30px;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;transition:transform .25s,box-shadow .25s;box-shadow:0 4px 14px rgba(60,40,20,.06)}
+.card:hover{transform:translateY(-5px) rotate(.4deg);box-shadow:0 16px 34px rgba(60,40,20,.16)}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:#eee}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .ph img{transform:scale(1.06)}
+.card .cap{padding:11px 14px;font-size:13.5px;color:var(--soft);display:flex;justify-content:space-between;align-items:center}
+.card .cap b{color:var(--ink);font-weight:600}
+.closing{max-width:680px;margin:0 auto;padding:10vh 7vw 7vh;text-align:center}
+.closing .big{font-size:clamp(26px,4.4vw,38px);font-weight:800;color:var(--ink)}
+.closing p{margin-top:18px;font-size:18px;color:var(--soft)}
+.foot{text-align:center;padding:40px 6vw 60px;color:var(--soft);font-size:13px;border-top:1px solid var(--line);margin-top:30px}
+.foot .heart{color:var(--accent);font-size:20px}
+/* lightbox */
+#lb{position:fixed;inset:0;background:rgba(20,16,12,.95);display:none;align-items:center;justify-content:center;z-index:99;flex-direction:column}
+#lb.on{display:flex}
+#lb img{max-width:92vw;max-height:80vh;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+#lb .lbcap{color:#f5f1ea;margin-top:16px;font-size:15px;letter-spacing:.04em}
+#lb .x{position:absolute;top:22px;right:28px;color:#fff;font-size:34px;cursor:pointer;opacity:.8}
+#lb .nav{position:absolute;top:50%;transform:translateY(-50%);color:#fff;font-size:48px;cursor:pointer;user-select:none;opacity:.7;padding:0 22px}
+#lb .nav:hover{opacity:1}
+#lb .prev{left:0}#lb .next{right:0}
+@media(max-width:560px){.grid{grid-template-columns:repeat(2,1fr);gap:11px;padding:14px 4vw 24px}.card .cap{font-size:12px;padding:9px 10px}}
+</style><div class="hero">
+<div class="bg" style="background-image:url('fotos/21.jpg')"></div><div class="scrim"></div>
+<div class="kicker">Feliz Día del Padre · 2026</div>
+<h1>Comiendo<br>Juntos</h1>
+<div class="sub">Un álbum para Papá — todas las veces que la mesa nos juntó</div>
+<div class="meta">24 mesas · 2019–2025</div>
+<div class="coverframe"><img src="fotos/21.jpg" alt="portada"></div>
+<div class="scroll">↓ deslizá para empezar</div>
+</div>
+<div class="intro">
+<div class="lead">Papá: si revisás estas fotos, hay una sola cosa en común.</div>
+<p>En todas estamos comiendo. Y en todas estás vos, en el centro de la mesa, haciendo lo que mejor sabés hacer: juntarnos. Cada plato fue una excusa; la comida de verdad siempre fue estar todos ahí, con vos.</p>
+<p>Esto es un repaso de seis años de sobremesas, de 2019 a hoy. Pasá las fotos despacio. Tocá cualquiera para verla grande.</p>
+<div class="sign">Con todo el cariño de los que siempre te guardan un lugar ❤</div>
+</div>
+<div class="year"><h2>2019</h2></div>
+<div class="grid">
+<div class="card" data-i="0"><div class="ph"><img loading="lazy" src="fotos/01.jpg" alt="21 de octubre de 2019"></div><div class="cap"><b>21 octubre</b><span>2019</span></div></div>
+</div>
+<div class="year"><h2>2020</h2></div>
+<div class="grid">
+<div class="card" data-i="1"><div class="ph"><img loading="lazy" src="fotos/02.jpg" alt="11 de octubre de 2020"></div><div class="cap"><b>11 octubre</b><span>2020</span></div></div>
+</div>
+<div class="year"><h2>2022</h2></div>
+<div class="grid">
+<div class="card" data-i="2"><div class="ph"><img loading="lazy" src="fotos/03.jpg" alt="17 de abril de 2022"></div><div class="cap"><b>17 abril</b><span>2022</span></div></div>
+<div class="card" data-i="3"><div class="ph"><img loading="lazy" src="fotos/04.jpg" alt="6 de agosto de 2022"></div><div class="cap"><b>6 agosto</b><span>2022</span></div></div>
+<div class="card" data-i="4"><div class="ph"><img loading="lazy" src="fotos/05.jpg" alt="20 de septiembre de 2022"></div><div class="cap"><b>20 septiembre</b><span>2022</span></div></div>
+<div class="card" data-i="5"><div class="ph"><img loading="lazy" src="fotos/06.jpg" alt="16 de octubre de 2022"></div><div class="cap"><b>16 octubre</b><span>2022</span></div></div>
+<div class="card" data-i="6"><div class="ph"><img loading="lazy" src="fotos/07.jpg" alt="18 de diciembre de 2022"></div><div class="cap"><b>18 diciembre</b><span>2022</span></div></div>
+<div class="card" data-i="7"><div class="ph"><img loading="lazy" src="fotos/08.jpg" alt="18 de diciembre de 2022"></div><div class="cap"><b>18 diciembre</b><span>2022</span></div></div>
+</div>
+<div class="year"><h2>2023</h2></div>
+<div class="grid">
+<div class="card" data-i="8"><div class="ph"><img loading="lazy" src="fotos/09.jpg" alt="15 de enero de 2023"></div><div class="cap"><b>15 enero</b><span>2023</span></div></div>
+<div class="card" data-i="9"><div class="ph"><img loading="lazy" src="fotos/10.jpg" alt="19 de junio de 2023"></div><div class="cap"><b>19 junio</b><span>2023</span></div></div>
+<div class="card" data-i="10"><div class="ph"><img loading="lazy" src="fotos/11.jpg" alt="6 de julio de 2023"></div><div class="cap"><b>6 julio</b><span>2023</span></div></div>
+<div class="card" data-i="11"><div class="ph"><img loading="lazy" src="fotos/12.jpg" alt="24 de diciembre de 2023"></div><div class="cap"><b>24 diciembre</b><span>2023</span></div></div>
+</div>
+<div class="year"><h2>2024</h2></div>
+<div class="grid">
+<div class="card" data-i="12"><div class="ph"><img loading="lazy" src="fotos/13.jpg" alt="29 de enero de 2024"></div><div class="cap"><b>29 enero</b><span>2024</span></div></div>
+<div class="card" data-i="13"><div class="ph"><img loading="lazy" src="fotos/14.jpg" alt="22 de marzo de 2024"></div><div class="cap"><b>22 marzo</b><span>2024</span></div></div>
+<div class="card" data-i="14"><div class="ph"><img loading="lazy" src="fotos/15.jpg" alt="22 de mayo de 2024"></div><div class="cap"><b>22 mayo</b><span>2024</span></div></div>
+<div class="card" data-i="15"><div class="ph"><img loading="lazy" src="fotos/16.jpg" alt="7 de junio de 2024"></div><div class="cap"><b>7 junio</b><span>2024</span></div></div>
+<div class="card" data-i="16"><div class="ph"><img loading="lazy" src="fotos/17.jpg" alt="12 de octubre de 2024"></div><div class="cap"><b>12 octubre</b><span>2024</span></div></div>
+<div class="card" data-i="17"><div class="ph"><img loading="lazy" src="fotos/18.jpg" alt="13 de octubre de 2024"></div><div class="cap"><b>13 octubre</b><span>2024</span></div></div>
+</div>
+<div class="year"><h2>2025</h2></div>
+<div class="grid">
+<div class="card" data-i="18"><div class="ph"><img loading="lazy" src="fotos/19.jpg" alt="13 de abril de 2025"></div><div class="cap"><b>13 abril</b><span>2025</span></div></div>
+<div class="card" data-i="19"><div class="ph"><img loading="lazy" src="fotos/20.jpg" alt="25 de mayo de 2025"></div><div class="cap"><b>25 mayo</b><span>2025</span></div></div>
+<div class="card" data-i="20"><div class="ph"><img loading="lazy" src="fotos/21.jpg" alt="15 de junio de 2025"></div><div class="cap"><b>15 junio</b><span>2025</span></div></div>
+<div class="card" data-i="21"><div class="ph"><img loading="lazy" src="fotos/22.jpg" alt="19 de julio de 2025"></div><div class="cap"><b>19 julio</b><span>2025</span></div></div>
+<div class="card" data-i="22"><div class="ph"><img loading="lazy" src="fotos/23.jpg" alt="13 de octubre de 2025"></div><div class="cap"><b>13 octubre</b><span>2025</span></div></div>
+<div class="card" data-i="23"><div class="ph"><img loading="lazy" src="fotos/24.jpg" alt="13 de octubre de 2025"></div><div class="cap"><b>13 octubre</b><span>2025</span></div></div>
+</div>
+<div class="closing">
+<div class="big">Gracias por cada mesa, viejo.</div>
+<p>Que sigan siendo muchas más. Te queremos.</p>
+</div>
+<div class="foot">Hecho con <span class="heart">♥</span> para el Día del Padre 2026 · 24 fotos · 2019–2025</div>
+<div id="lb"><span class="x" onclick="lbClose()">×</span><span class="nav prev" onclick="step(-1)">‹</span><span class="nav next" onclick="step(1)">›</span><img id="lbimg" src=""><div class="lbcap" id="lbcap"></div></div><script>
+const CARDS=[...document.querySelectorAll('.card')];
+const PH=CARDS.map(c=>{const im=c.querySelector('img');return{src:im.currentSrc||im.src,cap:im.alt};});
+let cur=0;
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbimg'),lbc=document.getElementById('lbcap');
+function lbOpen(i){cur=i;render();lb.classList.add('on');document.body.style.overflow='hidden';}
+function lbClose(){lb.classList.remove('on');document.body.style.overflow='';}
+function render(){const p=PH[cur];lbi.src=p.src;lbc.textContent=p.cap;}
+function step(d){cur=(cur+d+PH.length)%PH.length;render();}
+CARDS.forEach((c,i)=>c.addEventListener('click',()=>lbOpen(i)));
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lbClose();if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);});
+</script></body></html>
